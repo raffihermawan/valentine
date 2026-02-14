@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine, My Love ❤️</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body class="loading">
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="heart-loader"></div>
+    </div>
+
+    <!-- Audio Control -->
+    <div class="audio-control">
+        <button id="toggle-music" aria-label="Toggle Music">
+            <span>🎵 Our Song</span>
+        </button>
+        <audio id="bg-music" loop>
+            <source src="assets/aboutyou.mp3" type="audio/mp3"> 
+            <!-- Ganti dengsan file audio yang diinginkan -->
+        </audio>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="floating-hearts"></div>
+        <div class="hero-content" data-aos="fade-up">
+            <h1 class="hero-title">Happy Valentine, My Love ❤️</h1>
+            <p class="hero-subtitle">For the most beautiful person in my life</p>
+            <a href="#gallery" class="btn-primary">Click for a Surprise 💌</a>
+        </div>
+        <div class="scroll-indicator">
+            <span>↓</span>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <h2 class="section-title" data-aos="fade-up">Our Memories 📸</h2>
+        <div class="gallery-grid">
+            <!-- Placeholder images, user should replace src -->
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                <img src="images/moy1.jpg" alt="Memory 1">
+                <div class="caption">First Date ❤️</div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                <img src="images/moy2.jpg" alt="Memory 2">
+                <div class="caption">Sweet Moments 🥰</div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                <img src="images/moy3.jpg" alt="Memory 3">
+                <div class="caption">Every Smile ✨</div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400">
+                <img src="images/moy4.jpg" alt="Memory 4">
+                <div class="caption">Adventures 🌍</div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="500">
+                <img src="images/moy5.jpg" alt="Memory 5">
+                <div class="caption">Silly Times 🤪</div>
+            </div>
+            <div class="gallery-item" data-aos="zoom-in" data-aos-delay="600">
+                <img src="images/moy7.jpg" alt="Memory 6">
+                <div class="caption">Forever Us 💑</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Love Letter Section -->
+    <section id="letter" class="letter-section">
+        <div class="paper-container" data-aos="fade-up">
+            <div class="paper-content">
+                <p id="typewriter-text"></p>
+                <div class="signature" data-aos="fade-in" data-aos-delay="2000">
+                    Forever yours,<br>
+                    <strong> Apih & Ayu ❤️ </strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Countdown Section -->
+    <section id="countdown" class="countdown-section">
+        <h2 class="section-title" data-aos="fade-down">Counting Every Second With You ⏳</h2>
+        <div id="countdown-timer" class="timer-container" data-aos="zoom-in">
+            <div class="time-box">
+                <span id="days">00</span>
+                <p>Days</p>
+            </div>
+            <div class="time-box">
+                <span id="hours">00</span>
+                <p>Hours</p>
+            </div>
+            <div class="time-box">
+                <span id="minutes">00</span>
+                <p>Minutes</p>
+            </div>
+            <div class="time-box">
+                <span id="seconds">00</span>
+                <p>Seconds</p>
+            </div>
+        </div>
+        <p class="countdown-label">Until our next special day</p>
+    </section>
+
+    <!-- Final Surprise Section -->
+    <section id="surprise" class="surprise-section">
+        <div class="surprise-content" data-aos="flip-up">
+            <h2 class="surprise-title">Will You Always Be Mine?</h2>
+            <button id="final-btn" class="btn-secondary">YES! 💖</button>
+        </div>
+    </section>
+
+    <!-- Popup Modal -->
+    <div id="popup" class="popup-overlay">
+        <div class="popup-content">
+            <span class="close-popup">&times;</span>
+            <h2>I knew it! ❤️</h2>
+            <p>You are my forever. I love you so much!</p>
+            <div class="heart-animation">❤️</div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
